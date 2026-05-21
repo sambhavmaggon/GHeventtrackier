@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Event Tracker Login</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      overflow:hidden;
+      background:url('IMG_7577.JPG') no-repeat center center/cover;
+      position:relative;
+    }
+
+    /* Dark Overlay */
+    body::before{
+      content:'';
+      position:absolute;
+      top:0;
+      left:0;
+      width:100%;
+      height:100%;
+      background:rgba(0,0,0,0.45);
+      backdrop-filter: blur(3px);
+    }
+
+    .container{
+      position:relative;
+      z-index:2;
+      width:900px;
+      height:550px;
+      display:flex;
+      border-radius:20px;
+      overflow:hidden;
+      box-shadow:0 10px 40px rgba(0,0,0,0.4);
+      background:rgba(255,255,255,0.12);
+      backdrop-filter: blur(10px);
+    }
+
+    /* Left Side */
+    .left-panel{
+      flex:1;
+      color:white;
+      padding:50px;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      background:rgba(0,0,0,0.2);
+    }
+
+    .left-panel h1{
+      font-size:48px;
+      margin-bottom:20px;
+      letter-spacing:2px;
+    }
+
+    .left-panel p{
+      font-size:18px;
+      line-height:1.6;
+      margin-bottom:30px;
+    }
+
+    .calendar-box{
+      background:rgba(255,255,255,0.15);
+      padding:20px;
+      border-radius:15px;
+      width:220px;
+      color:white;
+      text-align:center;
+      border:1px solid rgba(255,255,255,0.2);
+    }
+
+    .calendar-box h2{
+      font-size:24px;
+      margin-bottom:10px;
+    }
+
+    .calendar-box p{
+      font-size:16px;
+      margin:5px 0;
+    }
+
+    /* Right Side Login */
+    .right-panel{
+      flex:1;
+      background:rgba(255,255,255,0.9);
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      padding:40px;
+    }
+
+    .login-box{
+      width:100%;
+      max-width:350px;
+    }
+
+    .login-box h2{
+      font-size:34px;
+      margin-bottom:10px;
+      color:#222;
+    }
+
+    .login-box p{
+      color:#555;
+      margin-bottom:30px;
+    }
+
+    .input-group{
+      margin-bottom:20px;
+    }
+
+    .input-group input{
+      width:100%;
+      padding:14px;
+      border:none;
+      border-radius:10px;
+      background:#f1f1f1;
+      font-size:15px;
+      outline:none;
+    }
+
+    .btn{
+      width:100%;
+      padding:14px;
+      border:none;
+      border-radius:10px;
+      background:#2563eb;
+      color:white;
+      font-size:16px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#1d4ed8;
+    }
+
+    .links{
+      margin-top:18px;
+      display:flex;
+      justify-content:space-between;
+      font-size:14px;
+    }
+
+    .links a{
+      text-decoration:none;
+      color:#2563eb;
+      transition:0.3s;
+    }
+
+    .links a:hover{
+      text-decoration:underline;
+    }
+
+    @media(max-width:900px){
+      .container{
+        flex-direction:column;
+        width:90%;
+        height:auto;
+      }
+
+      .left-panel,
+      .right-panel{
+        width:100%;
+      }
+
+      .left-panel{
+        align-items:center;
+        text-align:center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Left Side -->
+    <div class="left-panel">
+      <h1>Event Tracker</h1>
+
+      <p>
+        Organize your events, track schedules, and manage your calendar
+        all in one beautiful platform.
+      </p>
+
+      <div class="calendar-box">
+        <h2>📅 Calendar</h2>
+        <p>Meeting - 10:00 AM</p>
+        <p>Workshop - 1:30 PM</p>
+        <p>Team Event - 6:00 PM</p>
+      </div>
+    </div>
+
+    <!-- Right Side -->
+    <div class="right-panel">
+
+      <div class="login-box">
+        <h2>Login</h2>
+        <p>Welcome back! Please login to continue.</p>
+
+        <div class="input-group">
+          <input type="email" placeholder="Email Address">
+        </div>
+
+        <div class="input-group">
+          <input type="password" placeholder="Password">
+        </div>
+
+        <button class="btn">Login</button>
+
+        <div class="links">
+          <a href="#">Create Account</a>
+          <a href="#">Forgot Password?</a>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
